@@ -16,5 +16,6 @@ hello.fla
 cmp/
 out/
 tools/
+.dist/
 __pycache__/
 *.pyc
