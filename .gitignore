@@ -1,0 +1,20 @@
+# Third-party / copyrighted material — never commit
+source/
+assets/
+*.swf
+*.fla
+*.doc
+~$*
+KUNKUN_package.zip
+*.zip
+
+# Generated during runs
+logs/
+*.log
+probe.fla
+hello.fla
+cmp/
+out/
+tools/
+__pycache__/
+*.pyc
